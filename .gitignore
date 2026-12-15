@@ -1,0 +1,25 @@
+# Local Python runs and exercise outputs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+*.db
+*.db-*
+*.sqlite*
+*.duckdb*
+*.log
+
+# Keep private inputs, browser exports and credentials local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+cookies*.json
+storage-state*.json
+private/
+local-data/
+*progress*.json
