@@ -1,0 +1,4 @@
+{"id":"local-001","actual":{"action":"answer","metric":"paid","day":"2026-12-11","amount_fen":100000,"snapshot":"S0","queried":true}}
+{"id":"local-002","actual":{"action":"hold","reason":"incomplete","queried":false}}
+{"id":"local-003","actual":{"action":"clarify","missing":"metric","queried":false}}
+{"id":"local-004","actual":{"action":"deny","queried":false}}

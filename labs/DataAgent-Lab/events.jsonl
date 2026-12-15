@@ -1,0 +1,7 @@
+{"id":"prev","occurred_at":"12-12 08:00","received_at":"12-12 08:00","metric":"paid","day":"2026-12-11","run_no":1,"revision":1,"snapshot":"S0","complete":1,"quality":"pass"}
+{"id":"first","occurred_at":"12-13 08:50","received_at":"12-13 08:50","metric":"paid","day":"2026-12-12","run_no":1,"revision":1,"snapshot":"S1","complete":0,"quality":"pending"}
+{"id":"failed","occurred_at":"12-13 08:56","received_at":"12-13 08:56","metric":"paid","day":"2026-12-12","run_no":1,"revision":2,"snapshot":"S1","complete":0,"quality":"fail"}
+{"id":"failed","occurred_at":"12-13 08:56","received_at":"12-13 08:57","metric":"paid","day":"2026-12-12","run_no":1,"revision":2,"snapshot":"S1","complete":0,"quality":"fail"}
+{"id":"retry","occurred_at":"12-13 09:02","received_at":"12-13 09:02","metric":"paid","day":"2026-12-12","run_no":2,"revision":1,"snapshot":"S2","complete":1,"quality":"pending"}
+{"id":"ready","occurred_at":"12-13 09:10","received_at":"12-13 09:10","metric":"paid","day":"2026-12-12","run_no":2,"revision":2,"snapshot":"S2","complete":1,"quality":"pass"}
+{"id":"late","occurred_at":"12-13 08:59","received_at":"12-13 09:13","metric":"paid","day":"2026-12-12","run_no":1,"revision":3,"snapshot":"S1","complete":0,"quality":"fail"}

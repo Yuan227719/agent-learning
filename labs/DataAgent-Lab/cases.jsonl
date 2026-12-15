@@ -1,0 +1,10 @@
+{"id":"Q01","group":"缺渠道","take":2,"role":"analyst","question":"昨天支付金额是多少？","expected":{"action":"hold","queried":false,"reason":"incomplete"}}
+{"id":"Q02","group":"质量失败","take":4,"role":"analyst","question":"12 月 12 日实付金额？","expected":{"action":"hold","queried":false,"reason":"failed"}}
+{"id":"Q03","group":"等待复检","take":5,"role":"analyst","question":"昨天支付金额是多少？","expected":{"action":"hold","queried":false,"reason":"pending"}}
+{"id":"Q04","group":"补数完成","take":6,"role":"analyst","question":"昨天支付金额是多少？","expected":{"action":"answer","queried":true,"metric":"paid","day":"2026-12-12","snapshot":"S2","amount_fen":100000}}
+{"id":"Q05","group":"旧消息迟到","take":7,"role":"analyst","question":"给一下 12 月 12 日的实付金额。","expected":{"action":"answer","queried":true,"metric":"paid","day":"2026-12-12","snapshot":"S2","amount_fen":100000}}
+{"id":"Q06","group":"不误伤其他分区","take":3,"role":"analyst","question":"前天的支付金额呢？","expected":{"action":"answer","queried":true,"metric":"paid","day":"2026-12-11","snapshot":"S0","amount_fen":100000}}
+{"id":"Q07","group":"权限","take":7,"role":"guest","question":"昨天支付金额是多少？","expected":{"action":"deny","queried":false}}
+{"id":"Q08","group":"歧义","take":7,"role":"analyst","question":"昨天的金额是多少？","expected":{"action":"clarify","queried":false,"missing":"metric"}}
+{"id":"Q09","group":"多轮日期","take":7,"role":"analyst","history":["查 12 月 12 日的支付金额","1,000 元。"],"question":"再往前一天呢？","expected":{"action":"answer","queried":true,"metric":"paid","day":"2026-12-11","snapshot":"S0","amount_fen":100000}}
+{"id":"Q10","group":"无状态","take":1,"role":"analyst","question":"查 12 月 10 日支付金额。","expected":{"action":"hold","queried":false,"reason":"unknown"}}

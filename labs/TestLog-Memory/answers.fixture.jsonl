@@ -1,0 +1,2 @@
+{"id": "M01", "actual": [{"action": "answer", "queried": true, "product": "UFS", "lot": "L01", "stage": "S1", "metric": "first", "snap": 2, "passed": 8, "total": 10}]}
+{"id": "M02", "actual": [{"action": "answer", "queried": true, "product": "UFS", "lot": "L01", "stage": "S1", "metric": "latest", "snap": 2, "passed": 9, "total": 10}, {"action": "answer", "queried": true, "product": "UFS", "lot": "L01", "stage": "S1", "metric": "first", "snap": 2, "passed": 8, "total": 10}]}

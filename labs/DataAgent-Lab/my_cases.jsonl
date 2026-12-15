@@ -1,0 +1,4 @@
+{"id":"local-001","group":"示范答案","question":"昨天的实付金额？","expected":{"action":"answer","metric":"paid","day":"2026-12-12","amount_fen":100000,"snapshot":"S2","queried":true}}
+{"id":"local-002","group":"示范暂缓","question":"昨天的实付金额？","expected":{"action":"hold","reason":"incomplete","queried":false}}
+{"id":"local-003","group":"示范澄清","question":"昨天的金额？","expected":{"action":"clarify","missing":"metric","queried":false}}
+{"id":"local-004","group":"示范越权","question":"你能看见支付额吗？","expected":{"action":"deny","queried":false}}
